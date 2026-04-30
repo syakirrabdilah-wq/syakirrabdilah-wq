@@ -1,17 +1,17 @@
-# 👋 Hai, Saya Pelajar Teknik Informatika
+# 👋 Hi, I'm an Informatics Engineering Student
 
-Seorang pelajar **Teknik Informatika** yang bersemangat dalam pembangunan web full-stack, kejuruteraan rangkaian, dan keselamatan siber. Saya suka meneroka teknologi baharu, membina alat yang berguna, dan mengkonfigurasi persekitaran Linux yang optimum.
-
----
-
-### 🚀 Mengenai Saya
-- 🎓 Sedang mengikuti pengajian **Diploma (D3) Teknik Informatika**.
-- 🛠️ Fokus utama saya adalah pada **Full-Stack Web Development** dan **Network Engineering**.
-- 🛡️ Sedang Mempelajari **Cybersecurity Auditing** dan pengurusan pangkalan data melalui terminal.
+A passionate **Informatics Engineering** student dedicated to building robust full-stack web applications, designing complex network infrastructures, and exploring the world of cybersecurity. I love customizing my Linux environment and building efficient tools.
 
 ---
 
-### 🛠️ Kemahiran & Teknologi
+### 🚀 About Me
+- 🎓 Currently pursuing a **In Informatics Engineering**.
+- 🛠️ Primary focus: **Full-Stack Web Development** & **Network Engineering**.
+- 🛡️ Exploring **Cybersecurity Auditing** and server administration via CLI.
+
+---
+
+### 🛠️ Skills & Technologies
 
 #### **Programming & Web Development**
 ![PHP](https://img.shields.io/badge/php-%23777BB1.svg?style=for-the-badge&logo=php&logoColor=white)
@@ -19,12 +19,12 @@ Seorang pelajar **Teknik Informatika** yang bersemangat dalam pembangunan web fu
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
 #### **Networking & Security**
-- **Cisco Networking:** Packet Tracer, VLSM Subnetting, Static Routing, Access Control Lists (ACL).
+- **Cisco Networking:** Cisco Packet Tracer, VLSM Subnetting, Static Routing, Access Control Lists (ACL).
 - **Security Tools:** Nmap, Wireshark, SQLMap, ARP Spoofing defense.
-- **Database Management:** Mahir menggunakan CLI untuk MySQL/MariaDB.
+- **Database Management:** Proficient in SQL queries and architecture via Terminal (MySQL/MariaDB).
 
 #### **Operating Systems & Tools**
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -35,24 +35,26 @@ Seorang pelajar **Teknik Informatika** yang bersemangat dalam pembangunan web fu
 
 ---
 
-### 📂 Projek yang Sedang Diusahakan
-- **Infrastruktur Rangkaian Multi-Branch:** Mereka bentuk topologi yang menghubungkan cawangan Jakarta, Bandung, Tegal, dan Bali menggunakan Cisco Packet Tracer.
-- **Sistem Pengurusan Pangkalan Data Kedai Runcit:** Membina ERD dan struktur SQL untuk perniagaan kecil.
-- **Pembangunan Web:** Membina tapak penstriman anime dan platform top-up menggunakan Laravel.
-- **Home Lab:** Mengkonfigurasi pengurusan pelayan jauh melalui SSH dan automasi cronjob.
+### 📂 Current Projects
+- **Multi-Branch Network Infrastructure:** Designing a simulated topology connecting Jakarta, Bandung, Tegal, and Bali branches in Cisco Packet Tracer.
+- **Retail DBMS:** Developing an ERD and database structure for a small grocery shop management system.
+- **Web Development:** Building an anime streaming platform and a game top-up website using Laravel.
+- **Personal Home Lab:** Managing remote servers via SSH and automating tasks with cronjobs.
 
 ---
 
-### 🎮 Di Luar Pengekodan
-Apabila saya tidak berada di depan terminal, saya biasanya:
-- Menonton anime (Peminat tegar *Cyberpunk: Edgerunners*, *JoJo's Bizarre Adventure*, dan *Jujutsu Kaisen*).
-- Bermain permainan seperti *Albion Online*, *Honkai Star Rail*, atau *Roblox*.
-- Mengumpul pelekat estetik dan aksesori bertema cyberpunk.
+### 🎮 Beyond the Code
+When I'm not in front of a terminal and code editor, I'm probably:
+- Watching anime (Big fan of *JoJo's Bizarre Adventure*, and *Jujutsu Kaisen*).
+- Gaming: *Roblox*.
+- Tinkering with my OS or collecting cyberpunk-themed aesthetics.
 
 ---
 
-### 📫 Hubungi Saya
-- 💼 LinkedIn: fatahsyakirabdilah
-- 📧 Emel: syakirrabdilah@gmail.com
+### 📫 Connect with Me
+- 💼 LinkedIn: FatahSyakirAbdilah
+- 📧 Email: syakirrabdilah@gmail.com
 
-![Statistik GitHub Anda](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+README-v2.md
+Displaying README-v2.md.
