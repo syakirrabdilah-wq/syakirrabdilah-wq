@@ -54,7 +54,3 @@ When I'm not in front of a terminal and code editor, I'm probably:
 ### 📫 Connect with Me
 - 💼 LinkedIn: FatahSyakirAbdilah
 - 📧 Email: syakirrabdilah@gmail.com
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
-README-v2.md
-Displaying README-v2.md.
