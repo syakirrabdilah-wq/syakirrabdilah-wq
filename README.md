@@ -6,9 +6,8 @@ Seorang pelajar **Teknik Informatika** yang bersemangat dalam pembangunan web fu
 
 ### 🚀 Mengenai Saya
 - 🎓 Sedang mengikuti pengajian **Diploma (D3) Teknik Informatika**.
-- 💻 Menggunakan **Dell Laptop** dengan dual-boot **Windows 11** dan pelbagai distro **Linux** (PikaOS dengan Niri, Linux Mint, Ubuntu).
 - 🛠️ Fokus utama saya adalah pada **Full-Stack Web Development** dan **Network Engineering**.
-- 🛡️ Berminat dalam **Cybersecurity Auditing** dan pengurusan pangkalan data melalui terminal.
+- 🛡️ Sedang Mempelajari **Cybersecurity Auditing** dan pengurusan pangkalan data melalui terminal.
 
 ---
 
@@ -53,7 +52,7 @@ Apabila saya tidak berada di depan terminal, saya biasanya:
 ---
 
 ### 📫 Hubungi Saya
-- 💼 LinkedIn: [Pautan LinkedIn Anda]
-- 📧 Emel: [Emel Anda]
+- 💼 LinkedIn: fatahsyakirabdilah
+- 📧 Emel: syakirrabdilah@gmail.com
 
 ![Statistik GitHub Anda](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
